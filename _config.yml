@@ -1,14 +1,17 @@
 theme: jekyll-theme-minimal
 title: Zihan Gao
+# One plain sentence: used for the <meta name="description"> and social previews.
+description: "Zihan Gao builds benchmarks, grounded systems, and training methods that make AI faithful to the people, places, and communities it describes. Applied Scientist at Amazon AWS; Ph.D. in Information Science, University of Wisconsin–Madison."
 logo: assets/images/zihan_head_pro.JPG
-description: "PhD Candidate
-  <br>Information School
-  <br>University of Wisconsin-Madison
-  <br>Madison, WI 53706
-  <br>
-  <br>Email: zihan [dot] gao [at] wisc [dot] edu
-  <br>
-  <br><a href=\"https://scholar.google.com/citations?user=ZWC-IxkAAAAJ&hl=en&oi=sra\">Google Scholar</a>
-  <br><a href=\"https://www.linkedin.com/in/zihan-gao-520a92252\">Linkedin</a>"
-  
-  
+lang: en-US
+
+# Sidebar fields (rendered by _layouts/default.html)
+sidebar:
+  email: "zihan.gao@wisc.edu"
+  scholar: "https://scholar.google.com/citations?user=ZWC-IxkAAAAJ&hl=en&oi=sra"
+  github: "https://github.com/zihanngao"
+  linkedin: "https://www.linkedin.com/in/zihan-gao-520a92252"
+  cv: "assets/cv/Zihan_CV-32.pdf"
+  nav:
+    - { label: "About", href: "#about-me" }
+    - { label: "Publications", href: "#publications" }
