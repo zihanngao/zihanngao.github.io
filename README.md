@@ -9,7 +9,7 @@
 
 ## About me
 
-I am an Applied Scientist at Amazon AWS. I received my Ph.D. in Information Science from the University of Wisconsin–Madison in 2026, advised by Dr. [Jacob Thebault-Spieker](https://jacob.thebault-spieker.com) in the [Collaborative Computing Group](https://collab.ischool.wisc.edu), and earlier earned B.S. degrees in Information Science and Psychology at Peking University, where I worked with Dr. [Pengyi Zhang](https://scholar.google.com/citations?user=fL6FUdkAAAAJ&hl=en). My work appears in both HCI venues (CHI, CSCW, FAccT) and AI venues (AAAI, NeurIPS). Here is my [CV](assets/cv/Zihan_CV-32.pdf).
+I am an Applied Scientist at Amazon AWS. I received my Ph.D. in Information Science from the University of Wisconsin–Madison in 2026, advised by Dr. [Jacob Thebault-Spieker](https://jacob.thebault-spieker.com) in the [Collaborative Computing Group](https://collab.ischool.wisc.edu), and earlier earned B.S. degrees in Information Science and Psychology at Peking University, where I worked with Dr. [Pengyi Zhang](https://scholar.google.com/citations?user=fL6FUdkAAAAJ&hl=en). My work appears in both HCI venues and AI venues. Here is my [CV](assets/cv/Zihan_CV-32.pdf).
 
 <div class="hero" id="top">
   <h2 class="hero-title">Making AI faithful to the people, places, and communities it describes.</h2>
